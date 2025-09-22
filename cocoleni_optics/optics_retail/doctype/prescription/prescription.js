@@ -1,4 +1,3 @@
-
 frappe.ui.form.on('Prescription', {
   pd_od: function(frm){ refresh_total(frm); },
   pd_os: function(frm){ refresh_total(frm); },

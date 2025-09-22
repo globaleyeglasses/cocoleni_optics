@@ -5,9 +5,4 @@ app_description = "Minimal optics retail module with Prescription, Lens Order, a
 app_email = "hello@cocoleni.com"
 app_license = "MIT"
 
-# Include module on Desk
-app_include_js = []
-app_include_css = []
-
-# No fixtures needed for now; DocTypes will sync from files on install.
 fixtures = []
